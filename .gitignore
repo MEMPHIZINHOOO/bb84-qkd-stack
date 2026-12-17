@@ -1,0 +1,71 @@
+# ---------------------------------------------------------------------------
+# Secrets / cryptographic material  ::  NEVER commit these
+# ---------------------------------------------------------------------------
+certs/
+*.key
+*.crt
+*.pem
+*.pfx
+
+# Confidential documents (e.g. the internal project report)
+*.pdf
+
+# Key databases (contain generated key material)
+*.db
+*.sqlite
+*.sqlite3
+
+# ---------------------------------------------------------------------------
+# Large / binary experimental data and installers
+# ---------------------------------------------------------------------------
+# TimeTagger raw capture files (can be >100 MB)
+*.ttbin
+# TimeTagger installer and other packages
+*.deb
+*.zip
+
+# ---------------------------------------------------------------------------
+# Python environments and caches
+# ---------------------------------------------------------------------------
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------------------
+# Docs policy: keep ONLY the root README.md and requirements.txt.
+# No other markdown notes or text files belong in the repository.
+# ---------------------------------------------------------------------------
+*.md
+!/README.md
+*.txt
+!/requirements.txt
+
+# ---------------------------------------------------------------------------
+# Working files / scratch output from runs
+# ---------------------------------------------------------------------------
+.backups/
+resultado_live.txt
+test_*.txt
+test.txt
+
+# Nested/aux tooling that should not be versioned here
+Alice_Control/.git/
+.qodo/
+.codex/
+.agents/
+
+# ---------------------------------------------------------------------------
+# Editor / OS cruft
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp

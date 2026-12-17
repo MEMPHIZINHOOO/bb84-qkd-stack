@@ -1,0 +1,28 @@
+bb84-qkd-stack : End to end BB84 Quantum Key Distribution over real hardware
+Copyright 2026 Frederico José Vieira de Castro (m3mph1s) and Gonçalo Lobato Teixeira
+
+This product includes software developed at QuLab, the Quantum Optics Laboratory
+at Instituto Superior Técnico (IST), Lisbon.
+
+A substantial part of the optical system, hardware control, and quantum state
+analysis (the Alice_Control/ and Bob_Control/ modules) originates from the PhD
+research of Gonçalo Lobato Teixeira. The integration and software layer (the
+application, the authenticated TLS 1.3 classical channel, the Cascade and
+privacy amplification layer, the synchronised sifting and workflow) was
+developed by Frederico José Vieira de Castro (m3mph1s).
+
+Licensed under the Apache License, Version 2.0. See the LICENSE file for the
+full terms.
+
+------------------------------------------------------------------------------
+Third-party components
+------------------------------------------------------------------------------
+
+cascade/
+    The Cascade error-reconciliation algorithm in the cascade/ directory is
+    derived from the open-source "cascade-python" project by Bruno Rijsman
+    (https://github.com/brunorijsman/cascade-python), which is distributed
+    under the Apache License, Version 2.0. Copyright for the original Cascade
+    implementation belongs to its author. Any modifications made for integration
+    with this project do not change the origin or the license of the underlying
+    algorithm.
